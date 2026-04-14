@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="d1" id="My_div">
+    <p class="p1">
+        生而无畏，战至终章
+    </p>
+    </div>
+    <script>
+        //获取元素节点
+        var d = document.getElementById("My_div");
+        //修改class值
+        d.className = "dd1"
+        //修改id
+        d.id = "My_div"
+        //classlist方法
+        d.classList.add("new_class")
+        d.classList.remove("new_class")
+        d.classList.contains("dd1")//检查某class值是否存在
+        //d.classList.toggle()//将某个class移入或移出
+        
+        var pp = document.getElementsByClassName("p1")[0]
+        console.log(pp.innerHTML);//读取内容
+        console.log(pp.innerText);//读取内容
+        
+    </script>
+</body>
+
+</html>

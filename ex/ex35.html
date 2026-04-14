@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .Login{
+            width: 200px;
+        }
+    </style>
+</head>
+<body>
+<form action="" class="Login">
+    账号：<input type="text" id="inp1">
+    <br/>
+    密码：<input type="password" id="inp2" width="50px">
+    <br/>
+    <button type="submit">登录</button>
+    <a href="baidu.com"><p style="font-size: 10px;display: flex;justify-content: flex-end;">忘记密码</p></a>
+</form>
+
+<script>
+    var in1 = document.getElementById("inp1")
+    in1.oninput = function(){
+        console.log("正在输入中")
+    }
+    in1.onselect = function(){
+        console.log("已选中文本")
+    }
+    in1.onchange = function(){
+        console.log("修改完成")
+    }
+
+
+</script>
+</body>
+</html>

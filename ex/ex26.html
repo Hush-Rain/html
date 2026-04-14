@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 1. 创建元素
+        const div1 = document.createElement('div');
+        div1.textContent = '用户信息';
+
+        // 2. 创建属性节点
+        const roleAttr = document.createAttribute('data-role');
+
+        // 3. 设置属性节点的值
+        roleAttr.value = 'admin';
+
+        // 4. 将属性节点绑定到元素上
+        div1.setAttributeNode(roleAttr);
+
+        // 5. 添加到页面
+        document.body.appendChild(div1);
+
+        // 结果：<div data-role="admin">用户信息</div>
+    </script>
+</body>
+
+</html>

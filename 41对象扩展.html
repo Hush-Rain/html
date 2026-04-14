@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+    let name = "AAA"
+    const user = {
+        name,
+        age:20,
+    }
+    //对象属性名字与外部变量名字相同时可以省略
+
+    //属性名表达式
+    let propkey = "AAA"
+    let obj = {
+        [propkey]:true,
+        ["a"+"bc"]:123,
+    }//动态属性名
+
+    
+    var z = {a:10,b:20}
+    var n = {...z}
+    document.write(n)
+</script>
+
+
+
+</body>
+</html>

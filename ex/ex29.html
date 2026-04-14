@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+
+<body>
+<div class="d1" id="My_div"></div>
+<script>
+    //css操作
+    var dd = document.getElementById("My_div")
+    //方法一
+    dd.setAttribute("style","width:200px;height:200px;")
+    //方法二
+    dd.style.backgroundColor = "green"
+    // dd.style.width = "200px"
+    // dd.style.height = "200px"
+    //方法三(csstext会覆盖前面的样式)
+    dd.style.cssText = "width:200px;height:200px;margin:auto;background:green;"
+
+
+</script>
+</body>
+
+</html>

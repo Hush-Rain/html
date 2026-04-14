@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    #mydiv{
+        width: 200px;
+        height: 200px;
+        background-color: blueviolet;
+    }
+</style>
+</head>
+
+<body>
+
+<div id="mydiv"></div>
+<p id="p1"></p>
+<script>
+    var dd = document.getElementById("mydiv")
+    var pp = document.getElementById("p1")
+    dd.onclick = function(event){
+        pp.innerHTML += "点击了容器<br/>"
+    }
+    event.target.innerHTML = "点击之后"
+
+    console.log(event.type)//返回事件类型
+
+    event.preventDefault()//取消浏览器对当前事件的默认行为
+
+    
+</script>
+</body>
+
+</html>

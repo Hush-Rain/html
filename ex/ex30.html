@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <button  onclick="attempt()"id="btn1">这是一个按钮</button>
+    <p id="p1"></p>
+    <script>
+        var pp = document.getElementById("p1")
+        
+        function attempt(){
+            pp.style.color="green";
+            pp.style.fontSize = "20px";
+            pp.innerText = "点击了按钮";
+        }
+
+        //方法二
+        var btn = document.getElementById("btn1")
+        btn.onclick = attempt
+        
+        //方法三
+        //btn.addEventListener("事件类型",函数)
+    </script>
+</body>
+</html>

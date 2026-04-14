@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p{
+            color: blueviolet;
+        }
+    </style>
+</head>
+<body>
+    <p class=c1 id=i1>你好你好</p>
+<h1 class="h1">hhh</h1>
+    <script>
+        document.getElementById('i1').innerHTML = "修改后i1";
+
+        document.getElementsByClassName("h1")[0].innerHTML = "修改后h1";
+        document.querySelector(".h1").innerHTML = "css选择器"
+    </script>
+
+</body>
+</html>

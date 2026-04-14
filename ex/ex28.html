@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            background-color: aquamarine;
+            height: 200px;
+            width: 300px;
+
+        }
+    </style>
+</head>
+
+<body>
+<div id="div1"></div>
+<script>
+var dd = document.getElementById("div1")
+
+//获取元素高度(包含padding部分)
+console.log(dd.clientHeight)
+//获取元素宽度(包含padding部分)
+console.log(dd.clientWidth)
+//获取视口高度
+dd.document.clientHeight
+//获取网页总高度
+dd.body.clientHeight
+
+//元素总高度和总宽度(包括padding和溢出部分)
+dd.scrollHeight
+dd.scrollWidth
+
+//元素的css高度和宽度（包括元素本身，padding和border）
+dd.offsetHeight
+dd.offsetWidth
+
+//定位到父级左（上）边界的间距
+dd.offsetLeft
+dd.offsetTop
+</script>
+</body>
+
+</html>

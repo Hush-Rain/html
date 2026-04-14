@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class = "d1" id = "d1"></div>
+    <script>
+    //创建节点    
+    var newElement = document.createElement('p');
+    
+    //为节点赋值
+    newElement.id = "my_Ele";
+    newElement.className = "Ele";
+    newElement.style.color = "green";
+    newElement.style.fontSize = 20;
+    
+    newElement.innerHTML = "你好你好";
+
+    //将节点添加到元素
+    document.getElementsByClassName("d1")[0].appendChild(newElement);
+    </script>
+</body>
+
+</html>

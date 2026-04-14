@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+    </style>
+</head>
+
+<body>
+<input type="text" id="ip1">
+<p id="p1"></p>
+<script>
+    var ii = document.getElementById("ip1")
+    var pp = document.getElementById("p1")
+    // ii.onkeydown = function(){
+    //     pp.innerHTML += "按下了键盘<br/>"
+    // }
+
+    // ii.onkeypress = function(){
+    //     pp.innerHTML += "按下了有值键盘<br/>"
+    // }
+
+    // ii.onkeyup = function(){
+    //     pp.innerHTML += "松开了键盘<br/>"
+    // }
+
+    ii.onkeyup = function(event){
+        pp.innerHTML += "按下的键盘是："+event.target.value+";"+"键盘标识是："+event.keyCode+"<br/>"
+        
+    }
+
+</script>
+</body>
+
+</html>

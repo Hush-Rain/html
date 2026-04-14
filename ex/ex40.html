@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    div{
+        width: 200px;
+        height: 200px;
+        background-color: blueviolet;
+    }
+</style>
+</head>
+<body>
+<div id="div1"></div>
+
+    <script>
+        var opa = 1;
+        var timer = setInterval(function(){
+            opa -= 0.01;
+            document.getElementById("div1").style.opacity = opa;
+        },30)//利用循环计时器实现渐变颜色
+
+    </script>
+
+</body>
+</html>

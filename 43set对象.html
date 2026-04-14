@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+    const set1 = new Set()//定义set对象
+    var arr = [1,2,3,4,5,3]
+    arr.forEach(x => set1.add(x))//循环为set1添加对象
+    set1.forEach(x => document.write(x))//循环打印set对象
+
+    document.write("<br/>")
+
+
+    var arr1 = [...(new Set([1,1,2,2,4,4,5]))]//去除重复数字
+    document.write(arr1)
+
+    set1.size//数组的元素数量
+   </script> 
+</body>
+</html>

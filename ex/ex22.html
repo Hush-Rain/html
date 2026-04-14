@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+<script>
+    var timer = Date.now()
+    document.write(timer)
+    document.write("<br>")
+    document.write(new Date())
+    document.write("<br>")
+
+    document.write(new Date(timer).getDate()+"号")
+    document.write("<br>")
+    document.write("星期"+new Date(timer).getDay())
+    document.write("<br>")
+    document.write(new Date(timer).getFullYear(),"年")
+    document.write("<br>")
+    document.write(new Date(timer).getMonth(),"月")
+    document.write("<br>")
+
+</script>
+</body>
+
+</html>

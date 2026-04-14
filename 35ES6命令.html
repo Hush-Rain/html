@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        for (var i = 0;i<10;i++){
+            console.log(i)
+        }
+        document.write(i)
+        //var定义的变量在for外面可以访问
+
+        for(let j = 0;j<10;j++){
+            console.log(j)
+        }
+        document.write(j)
+        //let定义的变量在for外面不能访问
+
+        const k = 100
+        k = 200
+        //const定义的常量值不能再改
+    </script>
+</body>
+</html>

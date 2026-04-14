@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <ul id="orderfood">
+        <h1 id="menu">菜单</h1>
+        <li id="food1" class="food">白切鸡</li>
+        <p id="introduce1">原汁原味，皮脆肉滑</p>
+        <li id="food2" class="food">烧鸭</li>
+        <p id="introduce2">外酥里嫩，鲜香可口</p>
+    </ul>
+    <script>
+        var list = document.getElementById("orderfood")
+        var select1 = document.getElementsByClassName("food")
+        list.addEventListener("click", function (e) {
+            if (e.target.tagName == "LI") {
+
+                // 遍历所有 class 为 "food" 的元素，统一设为绿色
+                for (var i = 0; i < select1.length; i++) {
+                    select1[i].style.color = "green";
+                }
+            }
+        })
+    </script>
+
+</body>
+
+</html>
